@@ -105,3 +105,51 @@ p {
     position: relative;
     margin-bottom: -3px;
 }
+
+.jc {
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 15px;
+  background: #0a0f24;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(106, 17, 203, 0.6);
+  animation: glow 3s infinite alternate;
+}
+
+.jc img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;  /* circle image */
+  border: 3px solid #2575fc;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.jc h3 {
+  font-size: 20px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* gradient text */
+  margin-bottom: 10px;
+}
+
+.jc .links a {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 14px;
+  background: #2575fc;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.jc .links a:hover {
+  background: #6a11cb;
+}
+
+/* Glowing border animation */
+@keyframes glow {
+  from { box-shadow: 0 0 10px #6a11cb; }
+  to   { box-shadow: 0 0 25px #2575fc; }
+}
